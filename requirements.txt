@@ -1,0 +1,9 @@
+# Python 3.11+ ; versions used for the paper in brackets
+numpy        # (2.4.6)
+scipy        # (1.17.1)
+pandas       # (3.1.0)
+matplotlib   # (3.11.2)
+ipython      # needed by the notebook (display)
+nbclient     # only to run the notebook from the command line (run_eq_paper.py)
+nbformat
+ipykernel

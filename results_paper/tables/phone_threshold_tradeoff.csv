@@ -1,0 +1,5 @@
+threshold,cell-earthquake rows,share of rows,triggers kept,share of triggers,distinct sites
+>= 1,4195,1,5492,1,1096
+>= 2,868,0.207,2165,0.394,331
+>= 3,266,0.063,961,0.175,122
+>= 5,40,0.01,234,0.043,27

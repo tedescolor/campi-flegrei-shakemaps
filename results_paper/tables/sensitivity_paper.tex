@@ -1,0 +1,42 @@
+\begin{table}[htbp]
+	\centering
+	\caption{Sensitivity of the main model comparisons to the range of the site amplification field and to the smartphone cell size. Entries are relative changes in held-out RMSE, in percent, with two-way cluster-robust $p$-values in parentheses. The primary analysis uses a range of $0.45$~km and cells of $0.20$~km; each alternative changes one of these choices.}
+	\label{tab:sensitivity}
+	\footnotesize
+	\setlength{\tabcolsep}{3pt}
+	\begin{tabular}{lrrrrr}
+		\toprule
+		& \multicolumn{5}{c}{Exclusion radius $R$ (km)} \\
+		\cmidrule(l){2-6}
+		Analysis & 0 & 0.5 & 1 & 1.5 & 3 \\
+		\midrule
+		\multicolumn{6}{l}{\mdl{1DS+S2S} vs \mdl{1DS}, ShakeMap} \\
+		\quad range $0.24$~km & $-1.0\%$ (0.609) & $+1.4\%$ (0.490) & $-1.0\%$ (0.611) & $-2.9\%$ (0.205) & $+1.5\%$ (0.542) \\
+		\quad primary & $-4.5\%$ (0.032) & $-3.8\%$ (0.046) & $-2.9\%$ (0.050) & $-3.1\%$ (0.195) & $+1.2\%$ (0.609) \\
+		\quad range $0.70$~km & $-5.3\%$ (0.184) & $-6.0\%$ (0.111) & $-6.0\%$ (0.035) & $-2.9\%$ (0.290) & $+0.5\%$ (0.837) \\
+		\midrule
+		\multicolumn{6}{l}{\mdl{1DS+S2S} vs \mdl{1DS}, GMF} \\
+		\quad range $0.24$~km & $-6.9\%$ (0.016) & $-3.5\%$ (0.131) & $-2.5\%$ (0.172) & $-2.4\%$ (0.126) & $+2.2\%$ (0.297) \\
+		\quad primary & $-8.3\%$ (0.010) & $-6.1\%$ (0.037) & $-3.8\%$ (0.059) & $-2.4\%$ (0.154) & $+2.0\%$ (0.325) \\
+		\quad range $0.70$~km & $-8.5\%$ (0.022) & $-7.0\%$ (0.059) & $-5.7\%$ (0.043) & $-2.3\%$ (0.274) & $+1.3\%$ (0.453) \\
+		\midrule
+		\multicolumn{6}{l}{\mdl{2DS+S2S} vs \mdl{1DS+S2S}, ShakeMap} \\
+		\quad range $0.24$~km & $-1.9\%$ (0.757) & $-2.9\%$ (0.579) & $-6.3\%$ (0.235) & $-8.9\%$ (0.126) & $-19.7\%$ (0.034) \\
+		\quad primary & $-3.1\%$ (0.667) & $-2.4\%$ (0.687) & $-7.1\%$ (0.247) & $-10.0\%$ (0.121) & $-19.3\%$ (0.050) \\
+		\quad range $0.70$~km & $-5.0\%$ (0.511) & $-3.4\%$ (0.605) & $-6.9\%$ (0.292) & $-10.2\%$ (0.155) & $-15.7\%$ (0.125) \\
+		\quad cells $0.50$~km & $-3.8\%$ (0.574) & $-6.1\%$ (0.307) & $-11.8\%$ (0.071) & $-12.3\%$ (0.085) & $-19.1\%$ (0.059) \\
+		\midrule
+		\multicolumn{6}{l}{\mdl{3DS+S2S} vs \mdl{1DS+S2S}, ShakeMap} \\
+		\quad range $0.24$~km & $-3.2\%$ (0.543) & $-2.6\%$ (0.560) & $-4.9\%$ (0.268) & $-6.3\%$ (0.206) & $-16.8\%$ (0.079) \\
+		\quad primary & $-4.8\%$ (0.391) & $-2.4\%$ (0.625) & $-6.2\%$ (0.192) & $-7.9\%$ (0.127) & $-17.3\%$ (0.075) \\
+		\quad range $0.70$~km & $-7.4\%$ (0.201) & $-4.1\%$ (0.444) & $-6.9\%$ (0.157) & $-9.3\%$ (0.085) & $-16.3\%$ (0.095) \\
+		\quad cells $0.50$~km & $-4.5\%$ (0.439) & $-3.8\%$ (0.445) & $-9.1\%$ (0.074) & $-9.0\%$ (0.117) & $-17.5\%$ (0.085) \\
+		\midrule
+		\multicolumn{6}{l}{\mdl{3DS+S2S} vs \mdl{2DS+S2S}, ShakeMap} \\
+		\quad range $0.24$~km & $-1.3\%$ (0.690) & $+0.3\%$ (0.909) & $+1.6\%$ (0.615) & $+2.9\%$ (0.350) & $+3.6\%$ (0.387) \\
+		\quad primary & $-1.8\%$ (0.668) & $+0.1\%$ (0.985) & $+1.0\%$ (0.798) & $+2.4\%$ (0.497) & $+2.5\%$ (0.585) \\
+		\quad range $0.70$~km & $-2.5\%$ (0.626) & $-0.7\%$ (0.872) & $0.0\%$ (0.996) & $+1.0\%$ (0.807) & $-0.7\%$ (0.893) \\
+		\quad cells $0.50$~km & $-0.7\%$ (0.878) & $+2.4\%$ (0.519) & $+3.0\%$ (0.458) & $+3.8\%$ (0.306) & $+2.1\%$ (0.663) \\
+		\bottomrule
+	\end{tabular}
+\end{table}

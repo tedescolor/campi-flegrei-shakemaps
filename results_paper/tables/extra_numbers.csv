@@ -1,0 +1,81 @@
+section,quantity,value
+Sec. 2,felt reports: raw,20655 (100.0%)
+Sec. 2,felt reports: above_VII,75 (0.4%)
+Sec. 2,felt reports: beyond_30km,1958 (9.5%)
+Sec. 2,felt reports: small_cells,7597 (36.8%)
+Sec. 2,felt reports: kept,11025 (53.4%)
+Sec. 2,"corr(M, log10 number of station records)",0.37 (p=0.0298)
+Sec. 2,"corr(M, log10 number of smartphone triggers)",-0.29 (p=0.1)
+Sec. 2,"corr(M, log10 number of felt reports)",0.57 (p=0.000395)
+Table 2,2ds: max |beta_PGA recomputed - saved| (check),1.3e-05
+Table 2,"2ds: beta_0,PSmA (intercept)",-3.660
+Table 2,"2ds: beta_1,PSmA (M)",0.923
+Table 2,"2ds: beta_2,PSmA (log10 R)",0.701
+Table 2,"2ds: beta_3,PSmA (M log10 R)",-0.745
+Table 2,"2ds: beta_4,PSmA (R)",0.009
+Table 2,3ds: max |beta_PGA recomputed - saved| (check),7.6e-05
+Table 2,"3ds: beta_0,PSmA (intercept)",-3.551
+Table 2,"3ds: beta_1,PSmA (M)",0.890
+Table 2,"3ds: beta_2,PSmA (log10 R)",0.616
+Table 2,"3ds: beta_3,PSmA (M log10 R)",-0.716
+Table 2,"3ds: beta_4,PSmA (R)",0.007
+Table 2,3ds: alpha_0,4.805
+Table 2,"2ds+r: beta_0,PSmA (intercept)",-3.434
+Table 2,"2ds+r: beta_1,PSmA (M)",0.848
+Table 2,"2ds+r: beta_2,PSmA (log10 R)",0.626
+Table 2,"2ds+r: beta_3,PSmA (M log10 R)",-0.620
+Table 2,"2ds+r: beta_4,PSmA (R)",-0.032
+Table 2,"3ds+r: beta_0,PSmA (intercept)",-3.400
+Table 2,"3ds+r: beta_1,PSmA (M)",0.840
+Table 2,"3ds+r: beta_2,PSmA (log10 R)",0.603
+Table 2,"3ds+r: beta_3,PSmA (M log10 R)",-0.629
+Table 2,"3ds+r: beta_4,PSmA (R)",-0.024
+Table 2,3ds+r: alpha_0,4.876
+Table 3,PGA 0.5% g: 3ds,3.6
+Table 3,PGA 0.5% g: 3ds+r,3.6
+Table 3,PGA 0.5% g: Worden et al. (2012),2.9
+Table 3,PGA 0.5% g: Faenza and Michelini (2010),3.5
+Table 3,PGA 1% g: 3ds,3.8
+Table 3,PGA 1% g: 3ds+r,3.8
+Table 3,PGA 1% g: Worden et al. (2012),3.3
+Table 3,PGA 1% g: Faenza and Michelini (2010),4.2
+Table 3,PGA 2% g: 3ds,3.9
+Table 3,PGA 2% g: 3ds+r,3.9
+Table 3,PGA 2% g: Worden et al. (2012),3.8
+Table 3,PGA 2% g: Faenza and Michelini (2010),5.0
+Table 3,PGA 3% g: 3ds,4.0
+Table 3,PGA 3% g: 3ds+r,4.0
+Table 3,PGA 3% g: Worden et al. (2012),4.1
+Table 3,PGA 3% g: Faenza and Michelini (2010),5.5
+Table 3,PGA 4% g: 3ds,4.1
+Table 3,PGA 4% g: 3ds+r,4.1
+Table 3,PGA 4% g: Worden et al. (2012),4.3
+Table 3,PGA 4% g: Faenza and Michelini (2010),5.8
+Sec. 6.1,"MSE reduction GMF -> ShakeMap at R = 0, range over models",52% to 60%
+4.2.3,1ds+r: distance correlation of b_hat with magnitude,0.216
+4.2.3,"1ds+r: permutation p-value, b_hat vs magnitude",0.92
+4.2.3,1ds+r: distance correlation of b_hat with chronological order,0.213
+4.2.3,"1ds+r: permutation p-value, b_hat vs chronological order",0.897
+4.2.3,2ds+r: distance correlation of b_hat with magnitude,0.251
+4.2.3,"2ds+r: permutation p-value, b_hat vs magnitude",0.748
+4.2.3,2ds+r: distance correlation of b_hat with chronological order,0.22
+4.2.3,"2ds+r: permutation p-value, b_hat vs chronological order",0.913
+4.2.3,3ds+r: distance correlation of b_hat with magnitude,0.243
+4.2.3,"3ds+r: permutation p-value, b_hat vs magnitude",0.814
+4.2.3,3ds+r: distance correlation of b_hat with chronological order,0.226
+4.2.3,"3ds+r: permutation p-value, b_hat vs chronological order",0.889
+Table 4,"R = 0 km: stations removed per fold, median",1
+Table 4,"R = 0 km: stations removed per fold, maximum",1
+Table 4,R = 0 km: median distance to nearest retained station [km],0.73
+Table 4,"R = 0.5 km: stations removed per fold, median",1
+Table 4,"R = 0.5 km: stations removed per fold, maximum",4
+Table 4,R = 0.5 km: median distance to nearest retained station [km],0.77
+Table 4,"R = 1 km: stations removed per fold, median",2
+Table 4,"R = 1 km: stations removed per fold, maximum",7
+Table 4,R = 1 km: median distance to nearest retained station [km],1.25
+Table 4,"R = 1.5 km: stations removed per fold, median",4
+Table 4,"R = 1.5 km: stations removed per fold, maximum",10
+Table 4,R = 1.5 km: median distance to nearest retained station [km],1.65
+Table 4,"R = 3 km: stations removed per fold, median",10
+Table 4,"R = 3 km: stations removed per fold, maximum",21
+Table 4,R = 3 km: median distance to nearest retained station [km],3.21

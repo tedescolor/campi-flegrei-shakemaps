@@ -1,0 +1,4 @@
+data source,observations,unit,min,q25,median,q75,max,sd,note
+stations (PGA),901,log10 PGA [g],-4.004,-2.569,-2.005,-1.421,-0.24,0.72,39 fixed sites
+"smartphones, 0.2 km cells",4195,log10 acc [g],-2.484,-1.946,-1.702,-1.396,-0.332,0.388,1096 distinct cells
+felt cells (>= 5 reports),1150,mean intensity,2.25,3.4,3.667,4,5.2,0.44,144 distinct cells

@@ -1,0 +1,46 @@
+arm,scene,buffer_km,comparison,A,B,RMSE A,RMSE B,change A vs B [%],mean dMSE,p (two-way),CI lo,CI hi,n_eff
+range-hi,marginal,0,does the site amplification field help?  (stations only),1ds+r,1ds,0.4357,0.4759,-8.4631,0.0367,0.0215,0.0058,0.0677,221.407
+range-hi,marginal,0,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.4367,0.4754,-8.1263,0.0352,0.1096,-0.0084,0.0788,138.897
+range-hi,marginal,0,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.4301,0.4692,-8.3405,0.0352,0.0205,0.0058,0.0646,151.295
+range-hi,marginal,0,do phones add to a well-specified field?,2ds+r,1ds+r,0.4367,0.4357,0.2416,-0.0009,0.9413,-0.0261,0.0243,170.922
+range-hi,marginal,0,do phones + felt reports add to it?,3ds+r,1ds+r,0.4301,0.4357,-1.2829,0.0048,0.6559,-0.0171,0.0267,162.009
+range-hi,marginal,0,what the felt reports add on top of the phones,3ds+r,2ds+r,0.4301,0.4367,-1.5208,0.0058,0.4677,-0.0102,0.0217,112.633
+range-hi,marginal,0,control: phones with no field,2ds,1ds,0.4754,0.4759,-0.1259,0.0006,0.8092,-0.0042,0.0053,112.051
+range-hi,marginal,0,control: all data sources with no field,3ds,1ds,0.4692,0.4759,-1.4148,0.0064,0.2942,-0.0058,0.0185,142.708
+range-hi,marginal,0,"control: felt reports on top of phones, no field",3ds,2ds,0.4692,0.4754,-1.2906,0.0058,0.3372,-0.0063,0.0179,163.231
+range-hi,marginal,0.5,does the site amplification field help?  (stations only),1ds+r,1ds,0.4455,0.479,-6.9944,0.031,0.0589,-0.0012,0.0632,218.112
+range-hi,marginal,0.5,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.4519,0.4778,-5.4207,0.0241,0.2584,-0.0185,0.0667,140.429
+range-hi,marginal,0.5,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.4471,0.4712,-5.1095,0.0221,0.1249,-0.0065,0.0507,117.526
+range-hi,marginal,0.5,do phones add to a well-specified field?,2ds+r,1ds+r,0.4519,0.4455,1.4371,-0.0057,0.6727,-0.0332,0.0217,171.565
+range-hi,marginal,0.5,do phones + felt reports add to it?,3ds+r,1ds+r,0.4471,0.4455,0.3731,-0.0015,0.9076,-0.0273,0.0243,158.388
+range-hi,marginal,0.5,what the felt reports add on top of the phones,3ds+r,2ds+r,0.4471,0.4519,-1.0489,0.0043,0.6078,-0.0125,0.021,150.36
+range-hi,marginal,0.5,control: phones with no field,2ds,1ds,0.4778,0.479,-0.2508,0.0011,0.6289,-0.0036,0.0059,119.143
+range-hi,marginal,0.5,control: all data sources with no field,3ds,1ds,0.4712,0.479,-1.6208,0.0074,0.2311,-0.0049,0.0197,146.948
+range-hi,marginal,0.5,"control: felt reports on top of phones, no field",3ds,2ds,0.4712,0.4778,-1.3735,0.0062,0.314,-0.0062,0.0186,163.496
+range-hi,marginal,1,does the site amplification field help?  (stations only),1ds+r,1ds,0.4576,0.4853,-5.7101,0.0261,0.0429,0.0009,0.0514,229.49
+range-hi,marginal,1,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.461,0.4817,-4.2916,0.0195,0.3834,-0.0254,0.0644,137.977
+range-hi,marginal,1,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.4554,0.4755,-4.231,0.0187,0.1901,-0.0098,0.0472,123.939
+range-hi,marginal,1,do phones add to a well-specified field?,2ds+r,1ds+r,0.461,0.4576,0.7613,-0.0032,0.8262,-0.0326,0.0262,192.251
+range-hi,marginal,1,do phones + felt reports add to it?,3ds+r,1ds+r,0.4554,0.4576,-0.4691,0.002,0.8682,-0.0219,0.0258,179.094
+range-hi,marginal,1,what the felt reports add on top of the phones,3ds+r,2ds+r,0.4554,0.461,-1.2212,0.0052,0.6186,-0.0157,0.026,110.329
+range-hi,marginal,1,control: phones with no field,2ds,1ds,0.4817,0.4853,-0.732,0.0034,0.1696,-0.0015,0.0084,142.119
+range-hi,marginal,1,control: all data sources with no field,3ds,1ds,0.4755,0.4853,-2.0063,0.0094,0.1279,-0.0028,0.0215,170.341
+range-hi,marginal,1,"control: felt reports on top of phones, no field",3ds,2ds,0.4755,0.4817,-1.2837,0.0059,0.3153,-0.0059,0.0177,165.971
+range-hi,marginal,1.5,does the site amplification field help?  (stations only),1ds+r,1ds,0.477,0.488,-2.2521,0.0106,0.2737,-0.0088,0.03,650.642
+range-hi,marginal,1.5,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.4715,0.4829,-2.3653,0.0109,0.5973,-0.0307,0.0525,192.285
+range-hi,marginal,1.5,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.4651,0.4752,-2.1212,0.0095,0.4441,-0.0154,0.0344,173.954
+range-hi,marginal,1.5,do phones add to a well-specified field?,2ds+r,1ds+r,0.4715,0.477,-1.1514,0.0052,0.773,-0.0312,0.0417,124.297
+range-hi,marginal,1.5,do phones + felt reports add to it?,3ds+r,1ds+r,0.4651,0.477,-2.4998,0.0112,0.3967,-0.0154,0.0379,143.834
+range-hi,marginal,1.5,what the felt reports add on top of the phones,3ds+r,2ds+r,0.4651,0.4715,-1.3642,0.006,0.5456,-0.014,0.0261,117.332
+range-hi,marginal,1.5,control: phones with no field,2ds,1ds,0.4829,0.488,-1.0368,0.0049,0.1364,-0.0016,0.0115,165.874
+range-hi,marginal,1.5,control: all data sources with no field,3ds,1ds,0.4752,0.488,-2.6303,0.0124,0.0668,-0.0009,0.0256,282.156
+range-hi,marginal,1.5,"control: felt reports on top of phones, no field",3ds,2ds,0.4752,0.4829,-1.6101,0.0075,0.2496,-0.0055,0.0204,221.785
+range-hi,marginal,3,does the site amplification field help?  (stations only),1ds+r,1ds,0.4945,0.488,1.3383,-0.0064,0.4526,-0.0236,0.0108,143.414
+range-hi,marginal,3,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.4808,0.478,0.5941,-0.0027,0.9057,-0.0491,0.0437,135.816
+range-hi,marginal,3,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.4607,0.4613,-0.1379,0.0006,0.9661,-0.0272,0.0284,115.857
+range-hi,marginal,3,do phones add to a well-specified field?,2ds+r,1ds+r,0.4808,0.4945,-2.766,0.0133,0.5871,-0.0362,0.0628,133.699
+range-hi,marginal,3,do phones + felt reports add to it?,3ds+r,1ds+r,0.4607,0.4945,-6.8367,0.0323,0.1796,-0.0156,0.0802,150.072
+range-hi,marginal,3,what the felt reports add on top of the phones,3ds+r,2ds+r,0.4607,0.4808,-4.1865,0.019,0.1564,-0.0076,0.0455,128.561
+range-hi,marginal,3,control: phones with no field,2ds,1ds,0.478,0.488,-2.0467,0.0096,0.0496,0,0.0193,268.688
+range-hi,marginal,3,control: all data sources with no field,3ds,1ds,0.4613,0.488,-5.4596,0.0253,0.2221,-0.0161,0.0666,156.684
+range-hi,marginal,3,"control: felt reports on top of phones, no field",3ds,2ds,0.4613,0.478,-3.4842,0.0156,0.3599,-0.0186,0.0499,151.413

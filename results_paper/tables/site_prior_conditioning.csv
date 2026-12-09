@@ -1,0 +1,6 @@
+smartphone cells [km],range_r [km],sites,smallest eigenvalue,condition number,eigenvalues below the jitter
+one row per trigger,0.45,4060,2e-06,1.7813e+08,0.089901
+one row per trigger,1.5,4060,1e-06,1.14108e+09,0.435222
+0.20,0.45,1135,4.2e-05,1.14141e+06,0
+0.50,0.45,434,0.001327,10698.3,0
+1.10,0.45,153,0.017843,377.29,0

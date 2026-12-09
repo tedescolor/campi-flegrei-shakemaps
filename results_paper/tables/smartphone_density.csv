@@ -1,0 +1,4 @@
+role,"nearest phone [km], median",site-field correlation there
+estimating δS2S (persistent: every earthquake contributes),0.159,0.95
+resolving δW_E of the earthquake being predicted (only that one counts),0.589,0.624
+for comparison: nearest OTHER station,0.734,0.515

@@ -1,0 +1,181 @@
+arm,scene,buffer_km,comparison,A,B,RMSE A,RMSE B,change A vs B [%],mean dMSE,p (two-way),CI lo,CI hi,n_eff
+primary,conditional,0,does the site amplification field help?  (stations only),1ds+r,1ds,0.3021,0.3163,-4.4868,0.0088,0.0322,0.0008,0.0168,251.491
+primary,conditional,0,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.2928,0.2992,-2.1343,0.0038,0.7723,-0.0226,0.0301,68.2555
+primary,conditional,0,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.2875,0.3014,-4.6065,0.0082,0.3405,-0.009,0.0254,91.5512
+primary,conditional,0,do phones add to a well-specified field?,2ds+r,1ds+r,0.2928,0.3021,-3.0811,0.0055,0.667,-0.0204,0.0315,107.132
+primary,conditional,0,do phones + felt reports add to it?,3ds+r,1ds+r,0.2875,0.3021,-4.8285,0.0086,0.3906,-0.0115,0.0287,129.079
+primary,conditional,0,what the felt reports add on top of the phones,3ds+r,2ds+r,0.2875,0.2928,-1.803,0.0031,0.6682,-0.0113,0.0175,82.9321
+primary,conditional,0,control: phones with no field,2ds,1ds,0.2992,0.3163,-5.4108,0.0105,0.0443,0.0003,0.0208,479.109
+primary,conditional,0,control: all data sources with no field,3ds,1ds,0.3014,0.3163,-4.709,0.0092,0.123,-0.0026,0.021,399.015
+primary,conditional,0,"control: felt reports on top of phones, no field",3ds,2ds,0.3014,0.2992,0.7418,-0.0013,0.5909,-0.0063,0.0037,519.138
+primary,conditional,0.5,does the site amplification field help?  (stations only),1ds+r,1ds,0.3397,0.353,-3.787,0.0093,0.0459,0.0002,0.0183,249.351
+primary,conditional,0.5,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.3314,0.3295,0.5978,-0.0013,0.9244,-0.029,0.0264,72.9305
+primary,conditional,0.5,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.3316,0.3317,-0.0216,0,0.9961,-0.0197,0.0198,92.0831
+primary,conditional,0.5,do phones add to a well-specified field?,2ds+r,1ds+r,0.3314,0.3397,-2.4262,0.0055,0.6865,-0.0221,0.0332,110.635
+primary,conditional,0.5,do phones + felt reports add to it?,3ds+r,1ds+r,0.3316,0.3397,-2.3601,0.0054,0.6246,-0.0168,0.0275,132.941
+primary,conditional,0.5,what the felt reports add on top of the phones,3ds+r,2ds+r,0.3316,0.3314,0.0678,-0.0001,0.9847,-0.0158,0.0155,101.449
+primary,conditional,0.5,control: phones with no field,2ds,1ds,0.3295,0.353,-6.6792,0.0161,0.0104,0.004,0.0281,406.399
+primary,conditional,0.5,control: all data sources with no field,3ds,1ds,0.3317,0.353,-6.0374,0.0146,0.036,0.001,0.0282,371.547
+primary,conditional,0.5,"control: felt reports on top of phones, no field",3ds,2ds,0.3317,0.3295,0.6878,-0.0015,0.6097,-0.0074,0.0044,625.405
+primary,conditional,1,does the site amplification field help?  (stations only),1ds+r,1ds,0.3836,0.3953,-2.9493,0.0091,0.0503,-0,0.0182,400.963
+primary,conditional,1,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.3564,0.355,0.4043,-0.001,0.9488,-0.0331,0.0311,71.8992
+primary,conditional,1,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.3599,0.3613,-0.3769,0.001,0.931,-0.0219,0.0239,89.9317
+primary,conditional,1,do phones add to a well-specified field?,2ds+r,1ds+r,0.3564,0.3836,-7.0953,0.0201,0.2466,-0.0146,0.0549,123.719
+primary,conditional,1,do phones + felt reports add to it?,3ds+r,1ds+r,0.3599,0.3836,-6.1843,0.0176,0.1918,-0.0093,0.0446,152.902
+primary,conditional,1,what the felt reports add on top of the phones,3ds+r,2ds+r,0.3599,0.3564,0.9806,-0.0025,0.7984,-0.0223,0.0173,84.6125
+primary,conditional,1,control: phones with no field,2ds,1ds,0.355,0.3953,-10.1984,0.0302,0.0117,0.0072,0.0533,322.824
+primary,conditional,1,control: all data sources with no field,3ds,1ds,0.3613,0.3953,-8.6068,0.0257,0.0327,0.0023,0.0492,313.511
+primary,conditional,1,"control: felt reports on top of phones, no field",3ds,2ds,0.3613,0.355,1.7724,-0.0045,0.2239,-0.0119,0.0029,473.677
+primary,conditional,1.5,does the site amplification field help?  (stations only),1ds+r,1ds,0.4066,0.4194,-3.0699,0.0106,0.1948,-0.0057,0.027,447.371
+primary,conditional,1.5,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.3659,0.368,-0.5658,0.0015,0.9175,-0.0283,0.0313,77.9197
+primary,conditional,1.5,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.3746,0.3766,-0.5295,0.0015,0.8859,-0.0196,0.0226,96.7494
+primary,conditional,1.5,do phones add to a well-specified field?,2ds+r,1ds+r,0.3659,0.4066,-9.9898,0.0314,0.1208,-0.0087,0.0715,120.713
+primary,conditional,1.5,do phones + felt reports add to it?,3ds+r,1ds+r,0.3746,0.4066,-7.856,0.025,0.1274,-0.0075,0.0574,144.495
+primary,conditional,1.5,what the felt reports add on top of the phones,3ds+r,2ds+r,0.3746,0.3659,2.3707,-0.0064,0.4972,-0.0255,0.0126,98.0723
+primary,conditional,1.5,control: phones with no field,2ds,1ds,0.368,0.4194,-12.2566,0.0405,0.0273,0.0048,0.0761,243.217
+primary,conditional,1.5,control: all data sources with no field,3ds,1ds,0.3766,0.4194,-10.2093,0.0341,0.0654,-0.0023,0.0705,249.265
+primary,conditional,1.5,"control: felt reports on top of phones, no field",3ds,2ds,0.3766,0.368,2.3333,-0.0064,0.1834,-0.016,0.0032,365.916
+primary,conditional,3,does the site amplification field help?  (stations only),1ds+r,1ds,0.4475,0.4421,1.2237,-0.0048,0.6087,-0.0238,0.0141,150.285
+primary,conditional,3,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.361,0.3571,1.1001,-0.0028,0.8649,-0.0363,0.0306,88.8101
+primary,conditional,3,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.3701,0.3709,-0.2137,0.0006,0.955,-0.0204,0.0216,111.17
+primary,conditional,3,do phones add to a well-specified field?,2ds+r,1ds+r,0.361,0.4475,-19.3223,0.0699,0.0499,0,0.1398,121.522
+primary,conditional,3,do phones + felt reports add to it?,3ds+r,1ds+r,0.3701,0.4475,-17.2822,0.0632,0.0751,-0.0068,0.1332,127.549
+primary,conditional,3,what the felt reports add on top of the phones,3ds+r,2ds+r,0.3701,0.361,2.5288,-0.0067,0.585,-0.0313,0.0179,105.612
+primary,conditional,3,control: phones with no field,2ds,1ds,0.3571,0.4421,-19.2237,0.0679,0.0448,0.0017,0.1341,137.43
+primary,conditional,3,control: all data sources with no field,3ds,1ds,0.3709,0.4421,-16.0907,0.0578,0.1216,-0.0162,0.1319,141.239
+primary,conditional,3,"control: felt reports on top of phones, no field",3ds,2ds,0.3709,0.3571,3.8787,-0.0101,0.229,-0.0268,0.0067,270.981
+cell-50,conditional,0,does the site amplification field help?  (stations only),1ds+r,1ds,0.3021,0.3163,-4.4868,0.0088,0.0322,0.0008,0.0168,251.491
+cell-50,conditional,0,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.2905,0.2984,-2.6465,0.0047,0.6989,-0.0196,0.0289,73.0992
+cell-50,conditional,0,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.2886,0.3008,-4.0646,0.0072,0.3976,-0.0099,0.0243,96.4568
+cell-50,conditional,0,do phones add to a well-specified field?,2ds+r,1ds+r,0.2905,0.3021,-3.8362,0.0069,0.5739,-0.0177,0.0315,115.896
+cell-50,conditional,0,do phones + felt reports add to it?,3ds+r,1ds+r,0.2886,0.3021,-4.464,0.008,0.439,-0.0127,0.0287,131.784
+cell-50,conditional,0,what the felt reports add on top of the phones,3ds+r,2ds+r,0.2886,0.2905,-0.6528,0.0011,0.8775,-0.0133,0.0155,88.4188
+cell-50,conditional,0,control: phones with no field,2ds,1ds,0.2984,0.3163,-5.6539,0.011,0.0492,0,0.0219,449.605
+cell-50,conditional,0,control: all data sources with no field,3ds,1ds,0.3008,0.3163,-4.8844,0.0095,0.1256,-0.0028,0.0219,385.132
+cell-50,conditional,0,"control: felt reports on top of phones, no field",3ds,2ds,0.3008,0.2984,0.8157,-0.0015,0.569,-0.0066,0.0037,508.785
+cell-50,conditional,0.5,does the site amplification field help?  (stations only),1ds+r,1ds,0.3397,0.353,-3.787,0.0093,0.0459,0.0002,0.0183,249.351
+cell-50,conditional,0.5,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.319,0.3281,-2.7789,0.0059,0.6242,-0.0184,0.0302,78.5239
+cell-50,conditional,0.5,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.3268,0.3308,-1.2376,0.0027,0.7548,-0.0147,0.0201,108.607
+cell-50,conditional,0.5,do phones add to a well-specified field?,2ds+r,1ds+r,0.319,0.3397,-6.0908,0.0136,0.3071,-0.0131,0.0403,111.381
+cell-50,conditional,0.5,do phones + felt reports add to it?,3ds+r,1ds+r,0.3268,0.3397,-3.7999,0.0086,0.4454,-0.0141,0.0313,131.182
+cell-50,conditional,0.5,what the felt reports add on top of the phones,3ds+r,2ds+r,0.3268,0.319,2.4395,-0.005,0.5191,-0.0207,0.0107,97.9518
+cell-50,conditional,0.5,control: phones with no field,2ds,1ds,0.3281,0.353,-7.0646,0.017,0.0119,0.004,0.03,373.678
+cell-50,conditional,0.5,control: all data sources with no field,3ds,1ds,0.3308,0.353,-6.2831,0.0152,0.0394,0.0008,0.0296,349.626
+cell-50,conditional,0.5,"control: felt reports on top of phones, no field",3ds,2ds,0.3308,0.3281,0.8409,-0.0018,0.542,-0.0078,0.0042,623.691
+cell-50,conditional,1,does the site amplification field help?  (stations only),1ds+r,1ds,0.3836,0.3953,-2.9493,0.0091,0.0503,-0,0.0182,400.963
+cell-50,conditional,1,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.3385,0.3531,-4.1281,0.0101,0.489,-0.0192,0.0394,73.7384
+cell-50,conditional,1,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.3486,0.3607,-3.3698,0.0086,0.3935,-0.0117,0.0289,100.874
+cell-50,conditional,1,do phones add to a well-specified field?,2ds+r,1ds+r,0.3385,0.3836,-11.7561,0.0326,0.0713,-0.003,0.0681,118.003
+cell-50,conditional,1,do phones + felt reports add to it?,3ds+r,1ds+r,0.3486,0.3836,-9.1434,0.0257,0.0735,-0.0026,0.0539,144.466
+cell-50,conditional,1,what the felt reports add on top of the phones,3ds+r,2ds+r,0.3486,0.3385,2.9608,-0.0069,0.4583,-0.0256,0.0118,86.8226
+cell-50,conditional,1,control: phones with no field,2ds,1ds,0.3531,0.3953,-10.6711,0.0316,0.0141,0.0068,0.0563,297.181
+cell-50,conditional,1,control: all data sources with no field,3ds,1ds,0.3607,0.3953,-8.748,0.0261,0.0405,0.0012,0.0511,291.8
+cell-50,conditional,1,"control: felt reports on top of phones, no field",3ds,2ds,0.3607,0.3531,2.1528,-0.0054,0.1581,-0.0131,0.0022,462.037
+cell-50,conditional,1.5,does the site amplification field help?  (stations only),1ds+r,1ds,0.4066,0.4194,-3.0699,0.0106,0.1948,-0.0057,0.027,447.371
+cell-50,conditional,1.5,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.3564,0.3656,-2.5124,0.0066,0.6655,-0.0243,0.0376,73.3638
+cell-50,conditional,1.5,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.3699,0.3761,-1.6517,0.0046,0.6679,-0.0171,0.0264,94.834
+cell-50,conditional,1.5,do phones add to a well-specified field?,2ds+r,1ds+r,0.3564,0.4066,-12.3297,0.0382,0.0845,-0.0055,0.082,110.769
+cell-50,conditional,1.5,do phones + felt reports add to it?,3ds+r,1ds+r,0.3699,0.4066,-9.0143,0.0285,0.1166,-0.0075,0.0644,131.612
+cell-50,conditional,1.5,what the felt reports add on top of the phones,3ds+r,2ds+r,0.3699,0.3564,3.7817,-0.0098,0.3057,-0.0289,0.0094,95.0466
+cell-50,conditional,1.5,control: phones with no field,2ds,1ds,0.3656,0.4194,-12.8311,0.0423,0.0293,0.0045,0.08,237.191
+cell-50,conditional,1.5,control: all data sources with no field,3ds,1ds,0.3761,0.4194,-10.3263,0.0345,0.074,-0.0035,0.0725,242.249
+cell-50,conditional,1.5,"control: felt reports on top of phones, no field",3ds,2ds,0.3761,0.3656,2.8735,-0.0078,0.1149,-0.0176,0.002,364.983
+cell-50,conditional,3,does the site amplification field help?  (stations only),1ds+r,1ds,0.4475,0.4421,1.2237,-0.0048,0.6087,-0.0238,0.0141,150.285
+cell-50,conditional,3,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.3619,0.3544,2.1027,-0.0053,0.7716,-0.0425,0.0318,79.0598
+cell-50,conditional,3,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.3693,0.3713,-0.5317,0.0015,0.9001,-0.0221,0.025,101.236
+cell-50,conditional,3,do phones add to a well-specified field?,2ds+r,1ds+r,0.3619,0.4475,-19.125,0.0693,0.0591,-0.0028,0.1413,112.493
+cell-50,conditional,3,do phones + felt reports add to it?,3ds+r,1ds+r,0.3693,0.4475,-17.4665,0.0638,0.0849,-0.0093,0.137,121.604
+cell-50,conditional,3,what the felt reports add on top of the phones,3ds+r,2ds+r,0.3693,0.3619,2.0507,-0.0054,0.6631,-0.0305,0.0197,111.837
+cell-50,conditional,3,control: phones with no field,2ds,1ds,0.3544,0.4421,-19.8213,0.0698,0.0457,0.0014,0.1382,136.473
+cell-50,conditional,3,control: all data sources with no field,3ds,1ds,0.3713,0.4421,-16.0099,0.0576,0.1284,-0.0175,0.1327,140.723
+cell-50,conditional,3,"control: felt reports on top of phones, no field",3ds,2ds,0.3713,0.3544,4.7536,-0.0122,0.1328,-0.0284,0.0039,287.752
+primary,marginal,0,does the site amplification field help?  (stations only),1ds+r,1ds,0.4367,0.4759,-8.2552,0.0359,0.01,0.0092,0.0625,238.709
+primary,marginal,0,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.4414,0.4754,-7.1468,0.0311,0.1084,-0.0073,0.0695,160.401
+primary,marginal,0,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.4363,0.4692,-7.0171,0.0298,0.0186,0.0053,0.0543,180.822
+primary,marginal,0,do phones add to a well-specified field?,2ds+r,1ds+r,0.4414,0.4367,1.0808,-0.0041,0.737,-0.029,0.0208,145.219
+primary,marginal,0,do phones + felt reports add to it?,3ds+r,1ds+r,0.4363,0.4367,-0.0845,0.0003,0.9763,-0.0216,0.0222,136.972
+primary,marginal,0,what the felt reports add on top of the phones,3ds+r,2ds+r,0.4363,0.4414,-1.1528,0.0045,0.5225,-0.0096,0.0185,130.842
+primary,marginal,0,control: phones with no field,2ds,1ds,0.4754,0.4759,-0.1259,0.0006,0.8092,-0.0042,0.0053,112.051
+primary,marginal,0,control: all data sources with no field,3ds,1ds,0.4692,0.4759,-1.4148,0.0064,0.2942,-0.0058,0.0185,142.708
+primary,marginal,0,"control: felt reports on top of phones, no field",3ds,2ds,0.4692,0.4754,-1.2906,0.0058,0.3372,-0.0063,0.0179,163.231
+primary,marginal,0.5,does the site amplification field help?  (stations only),1ds+r,1ds,0.45,0.479,-6.0611,0.027,0.0371,0.0017,0.0522,229.183
+primary,marginal,0.5,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.4584,0.4778,-4.0575,0.0181,0.3332,-0.0194,0.0557,155.547
+primary,marginal,0.5,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.456,0.4712,-3.2268,0.0141,0.2346,-0.0096,0.0378,134.643
+primary,marginal,0.5,do phones add to a well-specified field?,2ds+r,1ds+r,0.4584,0.45,1.8768,-0.0077,0.543,-0.0331,0.0177,163.501
+primary,marginal,0.5,do phones + felt reports add to it?,3ds+r,1ds+r,0.456,0.45,1.3475,-0.0055,0.6312,-0.0286,0.0176,146.962
+primary,marginal,0.5,what the felt reports add on top of the phones,3ds+r,2ds+r,0.456,0.4584,-0.5195,0.0022,0.7709,-0.0129,0.0173,154.7
+primary,marginal,0.5,control: phones with no field,2ds,1ds,0.4778,0.479,-0.2508,0.0011,0.6289,-0.0036,0.0059,119.143
+primary,marginal,0.5,control: all data sources with no field,3ds,1ds,0.4712,0.479,-1.6208,0.0074,0.2311,-0.0049,0.0197,146.948
+primary,marginal,0.5,"control: felt reports on top of phones, no field",3ds,2ds,0.4712,0.4778,-1.3735,0.0062,0.314,-0.0062,0.0186,163.496
+primary,marginal,1,does the site amplification field help?  (stations only),1ds+r,1ds,0.4669,0.4853,-3.7816,0.0175,0.0592,-0.0007,0.0357,315.64
+primary,marginal,1,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.4684,0.4817,-2.7578,0.0126,0.5239,-0.0272,0.0525,157.567
+primary,marginal,1,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.4661,0.4755,-1.9892,0.0089,0.4696,-0.0159,0.0337,147.157
+primary,marginal,1,do phones add to a well-specified field?,2ds+r,1ds+r,0.4684,0.4669,0.3243,-0.0014,0.9227,-0.0309,0.028,160.379
+primary,marginal,1,do phones + felt reports add to it?,3ds+r,1ds+r,0.4661,0.4669,-0.1808,0.0008,0.9466,-0.0229,0.0245,153.659
+primary,marginal,1,what the felt reports add on top of the phones,3ds+r,2ds+r,0.4661,0.4684,-0.5034,0.0022,0.8071,-0.016,0.0204,120.8
+primary,marginal,1,control: phones with no field,2ds,1ds,0.4817,0.4853,-0.732,0.0034,0.1696,-0.0015,0.0084,142.119
+primary,marginal,1,control: all data sources with no field,3ds,1ds,0.4755,0.4853,-2.0063,0.0094,0.1279,-0.0028,0.0215,170.341
+primary,marginal,1,"control: felt reports on top of phones, no field",3ds,2ds,0.4755,0.4817,-1.2837,0.0059,0.3153,-0.0059,0.0177,165.971
+primary,marginal,1.5,does the site amplification field help?  (stations only),1ds+r,1ds,0.4761,0.488,-2.4392,0.0115,0.1539,-0.0045,0.0275,841.605
+primary,marginal,1.5,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.4712,0.4829,-2.4223,0.0112,0.5474,-0.0262,0.0485,221.143
+primary,marginal,1.5,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.4692,0.4752,-1.2567,0.0056,0.6225,-0.0174,0.0287,188.87
+primary,marginal,1.5,do phones add to a well-specified field?,2ds+r,1ds+r,0.4712,0.4761,-1.0197,0.0046,0.7629,-0.0262,0.0354,136.684
+primary,marginal,1.5,do phones + felt reports add to it?,3ds+r,1ds+r,0.4692,0.4761,-1.45,0.0065,0.5888,-0.0178,0.0308,147.476
+primary,marginal,1.5,what the felt reports add on top of the phones,3ds+r,2ds+r,0.4692,0.4712,-0.4348,0.0019,0.816,-0.0148,0.0186,135.037
+primary,marginal,1.5,control: phones with no field,2ds,1ds,0.4829,0.488,-1.0368,0.0049,0.1364,-0.0016,0.0115,165.874
+primary,marginal,1.5,control: all data sources with no field,3ds,1ds,0.4752,0.488,-2.6303,0.0124,0.0668,-0.0009,0.0256,282.156
+primary,marginal,1.5,"control: felt reports on top of phones, no field",3ds,2ds,0.4752,0.4829,-1.6101,0.0075,0.2496,-0.0055,0.0204,221.785
+primary,marginal,3,does the site amplification field help?  (stations only),1ds+r,1ds,0.4975,0.488,1.952,-0.0094,0.3246,-0.0285,0.0097,135.898
+primary,marginal,3,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.4705,0.478,-1.5733,0.0071,0.7181,-0.0327,0.047,157.458
+primary,marginal,3,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.4592,0.4613,-0.4699,0.002,0.8674,-0.0221,0.0261,128.718
+primary,marginal,3,do phones add to a well-specified field?,2ds+r,1ds+r,0.4705,0.4975,-5.4337,0.0262,0.2295,-0.0173,0.0696,150.911
+primary,marginal,3,do phones + felt reports add to it?,3ds+r,1ds+r,0.4592,0.4975,-7.7054,0.0367,0.1364,-0.0122,0.0855,155.174
+primary,marginal,3,what the felt reports add on top of the phones,3ds+r,2ds+r,0.4592,0.4705,-2.4023,0.0105,0.383,-0.0137,0.0347,137.621
+primary,marginal,3,control: phones with no field,2ds,1ds,0.478,0.488,-2.0467,0.0096,0.0496,0,0.0193,268.688
+primary,marginal,3,control: all data sources with no field,3ds,1ds,0.4613,0.488,-5.4596,0.0253,0.2221,-0.0161,0.0666,156.684
+primary,marginal,3,"control: felt reports on top of phones, no field",3ds,2ds,0.4613,0.478,-3.4842,0.0156,0.3599,-0.0186,0.0499,151.413
+cell-50,marginal,0,does the site amplification field help?  (stations only),1ds+r,1ds,0.4367,0.4759,-8.2552,0.0359,0.01,0.0092,0.0625,238.709
+cell-50,marginal,0,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.4383,0.4753,-7.7845,0.0338,0.0718,-0.0032,0.0708,184.043
+cell-50,marginal,0,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.4362,0.4693,-7.053,0.03,0.0234,0.0043,0.0556,190.276
+cell-50,marginal,0,do phones add to a well-specified field?,2ds+r,1ds+r,0.4383,0.4367,0.3746,-0.0014,0.8998,-0.0244,0.0215,157.101
+cell-50,marginal,0,do phones + felt reports add to it?,3ds+r,1ds+r,0.4362,0.4367,-0.1118,0.0004,0.9704,-0.0228,0.0236,120.249
+cell-50,marginal,0,what the felt reports add on top of the phones,3ds+r,2ds+r,0.4362,0.4383,-0.4846,0.0019,0.7837,-0.0118,0.0155,149.049
+cell-50,marginal,0,control: phones with no field,2ds,1ds,0.4753,0.4759,-0.1376,0.0006,0.8037,-0.0044,0.0057,108.811
+cell-50,marginal,0,control: all data sources with no field,3ds,1ds,0.4693,0.4759,-1.4038,0.0063,0.312,-0.0062,0.0188,141.607
+cell-50,marginal,0,"control: felt reports on top of phones, no field",3ds,2ds,0.4693,0.4753,-1.2679,0.0057,0.3532,-0.0066,0.018,161.45
+cell-50,marginal,0.5,does the site amplification field help?  (stations only),1ds+r,1ds,0.45,0.479,-6.0611,0.027,0.0371,0.0017,0.0522,229.183
+cell-50,marginal,0.5,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.4483,0.4777,-6.1499,0.0272,0.1347,-0.0089,0.0633,174.906
+cell-50,marginal,0.5,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.4518,0.4713,-4.1366,0.018,0.1397,-0.0062,0.0422,152.72
+cell-50,marginal,0.5,do phones add to a well-specified field?,2ds+r,1ds+r,0.4483,0.45,-0.3657,0.0015,0.8997,-0.0222,0.0252,154.044
+cell-50,marginal,0.5,do phones + felt reports add to it?,3ds+r,1ds+r,0.4518,0.45,0.401,-0.0016,0.892,-0.0258,0.0226,119.409
+cell-50,marginal,0.5,what the felt reports add on top of the phones,3ds+r,2ds+r,0.4518,0.4483,0.7695,-0.0031,0.6721,-0.0179,0.0117,159.774
+cell-50,marginal,0.5,control: phones with no field,2ds,1ds,0.4777,0.479,-0.2714,0.0012,0.6211,-0.0038,0.0063,117.438
+cell-50,marginal,0.5,control: all data sources with no field,3ds,1ds,0.4713,0.479,-1.6146,0.0073,0.2468,-0.0053,0.02,145.668
+cell-50,marginal,0.5,"control: felt reports on top of phones, no field",3ds,2ds,0.4713,0.4777,-1.3469,0.0061,0.3307,-0.0065,0.0187,161.808
+cell-50,marginal,1,does the site amplification field help?  (stations only),1ds+r,1ds,0.4669,0.4853,-3.7816,0.0175,0.0592,-0.0007,0.0357,315.64
+cell-50,marginal,1,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.4545,0.4815,-5.6269,0.0254,0.183,-0.0126,0.0633,179.385
+cell-50,marginal,1,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.4573,0.4756,-3.8532,0.0171,0.1629,-0.0073,0.0415,167.716
+cell-50,marginal,1,do phones add to a well-specified field?,2ds+r,1ds+r,0.4545,0.4669,-2.6697,0.0115,0.4271,-0.0176,0.0405,150.864
+cell-50,marginal,1,do phones + felt reports add to it?,3ds+r,1ds+r,0.4573,0.4669,-2.0705,0.0089,0.4785,-0.0164,0.0343,126.091
+cell-50,marginal,1,what the felt reports add on top of the phones,3ds+r,2ds+r,0.4573,0.4545,0.6156,-0.0026,0.7618,-0.0195,0.0144,138.157
+cell-50,marginal,1,control: phones with no field,2ds,1ds,0.4815,0.4853,-0.7666,0.0036,0.1719,-0.0016,0.0088,147.455
+cell-50,marginal,1,control: all data sources with no field,3ds,1ds,0.4756,0.4853,-1.9976,0.0093,0.1401,-0.0032,0.0218,166.802
+cell-50,marginal,1,"control: felt reports on top of phones, no field",3ds,2ds,0.4756,0.4815,-1.2405,0.0057,0.3386,-0.0063,0.0177,163.169
+cell-50,marginal,1.5,does the site amplification field help?  (stations only),1ds+r,1ds,0.4761,0.488,-2.4392,0.0115,0.1539,-0.0045,0.0275,841.605
+cell-50,marginal,1.5,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.4627,0.4826,-4.1337,0.0189,0.3426,-0.021,0.0587,219.673
+cell-50,marginal,1.5,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.4645,0.4751,-2.2291,0.01,0.4644,-0.0174,0.0373,172.244
+cell-50,marginal,1.5,do phones add to a well-specified field?,2ds+r,1ds+r,0.4627,0.4761,-2.8197,0.0126,0.4448,-0.0206,0.0458,127.14
+cell-50,marginal,1.5,do phones + felt reports add to it?,3ds+r,1ds+r,0.4645,0.4761,-2.4286,0.0109,0.4337,-0.017,0.0388,124.256
+cell-50,marginal,1.5,what the felt reports add on top of the phones,3ds+r,2ds+r,0.4645,0.4627,0.4024,-0.0017,0.8342,-0.0184,0.0149,145.031
+cell-50,marginal,1.5,control: phones with no field,2ds,1ds,0.4826,0.488,-1.102,0.0052,0.1252,-0.0015,0.012,165.895
+cell-50,marginal,1.5,control: all data sources with no field,3ds,1ds,0.4751,0.488,-2.6384,0.0124,0.0736,-0.0013,0.0261,271.504
+cell-50,marginal,1.5,"control: felt reports on top of phones, no field",3ds,2ds,0.4751,0.4826,-1.5535,0.0072,0.2714,-0.0059,0.0202,216.293
+cell-50,marginal,3,does the site amplification field help?  (stations only),1ds+r,1ds,0.4975,0.488,1.952,-0.0094,0.3246,-0.0285,0.0097,135.898
+cell-50,marginal,3,does the site amplification field help?  (stations + phones),2ds+r,2ds,0.4699,0.4774,-1.5675,0.0071,0.7414,-0.0363,0.0504,134.325
+cell-50,marginal,3,does the site amplification field help?  (all three data sources),3ds+r,3ds,0.457,0.4614,-0.9528,0.004,0.7771,-0.0247,0.0328,115.191
+cell-50,marginal,3,do phones add to a well-specified field?,2ds+r,1ds+r,0.4699,0.4975,-5.5377,0.0267,0.2423,-0.0189,0.0722,132.842
+cell-50,marginal,3,do phones + felt reports add to it?,3ds+r,1ds+r,0.457,0.4975,-8.1331,0.0386,0.1424,-0.0137,0.0909,146.255
+cell-50,marginal,3,what the felt reports add on top of the phones,3ds+r,2ds+r,0.457,0.4699,-2.7475,0.012,0.3569,-0.0141,0.038,153.754
+cell-50,marginal,3,control: phones with no field,2ds,1ds,0.4774,0.488,-2.1602,0.0102,0.0425,0.0004,0.02,262.347
+cell-50,marginal,3,control: all data sources with no field,3ds,1ds,0.4614,0.488,-5.4389,0.0252,0.2234,-0.0161,0.0665,157.437
+cell-50,marginal,3,"control: felt reports on top of phones, no field",3ds,2ds,0.4614,0.4774,-3.3511,0.015,0.3755,-0.019,0.049,152.405
